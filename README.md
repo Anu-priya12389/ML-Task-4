@@ -93,6 +93,7 @@ Technical Support
 
 The project includes a **bar chart** showing the number of customer feedback entries in each category.
 
+<img width="695" height="553" alt="image" src="https://github.com/user-attachments/assets/fcb1c9e3-1af2-4364-8baa-bd3bc0c4293b" />
 
 
 ---
