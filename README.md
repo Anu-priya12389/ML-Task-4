@@ -76,7 +76,8 @@ The model is evaluated using:
 
 **Input:**
 
-```App is slow every time I try.
+```
+App is slow every time I try.
 ```
 
 **Predicted Category:**
